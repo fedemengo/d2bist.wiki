@@ -35,3 +35,6 @@ the other approach (limiting the alphabet to the actual values in the chunk) the
 - $H_N(s1) = 1$
 - $H_N(s2) = 1$
 
+I had to [revert](https://github.com/fedemengo/d2bist/commit/709f9ce5912d217bcc0cfb8a7a037cbffc587578) to the sticking to the exact Shannon formula otherwise the results didn't make any sense and they were too much dependent of the choice of `chunk` and `slen`. 
+
+In particular to have meaningful results, it was required that $\dfrac{chunk}{slen} \backsimeq 2^{slen}$
